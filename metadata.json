@@ -1,0 +1,8 @@
+{
+  "name": "NightOwl Delivery",
+  "description": "Late-night delivery app for snacks, drinks, and essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
